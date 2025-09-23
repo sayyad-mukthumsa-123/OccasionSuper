@@ -28,7 +28,7 @@ function VendorUsers() {
         setLoading(true);
         setError("");
         const res = await fetch(
-          `${import.meta.env.VITE_BACKEND_URL || "https://ocassionsuper.onrender.com"
+          `${import.meta.env.VITE_BACKEND_URL || "https://occasionsuper.onrender.com"
           }/api/admin/vendors`,
           {
             credentials: "include",
@@ -123,7 +123,7 @@ function VendorUsers() {
       console.log("Sending request data:", requestData);
 
       const res = await fetch(
-        `${import.meta.env.VITE_BACKEND_URL || "https://ocassionsuper.onrender.com"
+        `${import.meta.env.VITE_BACKEND_URL || "https://occasionsuper.onrender.com"
         }/api/admin/users/create-vendor`,
         {
           method: "POST",
@@ -150,7 +150,7 @@ function VendorUsers() {
         toast.info("Sending email to vendor...", { autoClose: 1500 });
 
         const emailResponse = await fetch(
-          `${import.meta.env.VITE_BACKEND_URL || "https://ocassionsuper.onrender.com"}/api/vendorEmail/send-mail`,
+          `${import.meta.env.VITE_BACKEND_URL || "https://occasionsuper.onrender.com"}/api/vendorEmail/send-mail`,
           {
             method: "POST",
             headers: {
@@ -231,7 +231,7 @@ function VendorUsers() {
           onClick={() => navigate("/admin")}
           className="px-4 py-2 rounded-md border border-gray-500 bg-gray-500 text-white mb-4"
         >
-          ← Back
+          ← Back to Admin
         </button>
         <h1 className="text-2xl font-bold mb-2">Register New Vendor</h1>
         <p className="text-gray-600">
@@ -289,11 +289,10 @@ function VendorUsers() {
           <input
             type="email"
             name="email"
-            readOnly
             value={formData.email}
             onChange={handleInputChange}
             required
-            className="w-full cursor-not-allowed p-3 border border-gray-300 rounded-md text-sm"
+            className="w-full p-3 border border-gray-300 rounded-md text-sm"
             placeholder="Enter email address"
           />
         </div>
@@ -345,7 +344,7 @@ function VendorUsers() {
               : "bg-emerald-500 border-emerald-500 hover:bg-emerald-600"
               }`}
           >
-            {creating ? "Creating..." : "Create User"}
+            {creating ? "Creating..." : "Register Vendor"}
           </button>
         </div>
       </form>
