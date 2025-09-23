@@ -20,7 +20,7 @@ function Admin() {
         setLoading(true);
         setError("");
         const base =
-          import.meta.env.VITE_BACKEND_URL || "https://ocassionsuper.onrender.com";
+          import.meta.env.VITE_BACKEND_URL || "https://occasionsuper.onrender.com";
         const vendorsRes = await fetch(`${base}/api/admin/vendors`, {
           credentials: "include",
           signal: controller.signal,

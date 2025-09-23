@@ -186,7 +186,7 @@ const Register = () => {
 
       const response = await axios.post(
         `${import.meta.env.VITE_BACKEND_URL ||
-        "https://ocassionsuper.onrender.com"
+        "https://occasionsuper.onrender.com"
         }/api/register/vendor/register`,
         formDataObj,
         { headers: { "Content-Type": "multipart/form-data" } }

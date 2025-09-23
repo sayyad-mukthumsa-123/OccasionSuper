@@ -145,7 +145,7 @@ function VendorDetails() {
 
     try {
       setCheckingUser(true);
-      const base = import.meta.env.VITE_BACKEND_URL || "https://ocassionsuper.onrender.com";
+      const base = import.meta.env.VITE_BACKEND_URL || "https://occasionsuper.onrender.com";
       const res = await fetch(`${base}/api/admin/users/vendors?search=${encodeURIComponent(email)}`, {
         credentials: "include",
       });
@@ -172,7 +172,7 @@ function VendorDetails() {
         setLoading(true);
         setError("");
         const base =
-          import.meta.env.VITE_BACKEND_URL || "https://ocassionsuper.onrender.com";
+          import.meta.env.VITE_BACKEND_URL || "https://occasionsuper.onrender.com";
         
         console.log("Fetching vendor from:", `${base}/api/admin/vendors/${id}`);
         
@@ -217,7 +217,7 @@ function VendorDetails() {
     try {
       setSaving(true);
       const base =
-        import.meta.env.VITE_BACKEND_URL || "https://ocassionsuper.onrender.com";
+        import.meta.env.VITE_BACKEND_URL || "https://occasionsuper.onrender.com";
       const res = await fetch(`${base}/api/admin/vendors/${id}/status`, {
         method: "PATCH",
         headers: { "Content-Type": "application/json" },
@@ -245,7 +245,7 @@ function VendorDetails() {
         <div style={{ fontSize: 14, color: "#666" }}>
           <p>Debugging information:</p>
           <ul>
-            <li>Backend URL: {import.meta.env.VITE_BACKEND_URL || "https://ocassionsuper.onrender.com"}</li>
+            <li>Backend URL: {import.meta.env.VITE_BACKEND_URL || "https://occasionsuper.onrender.com"}</li>
             <li>Vendor ID: {id}</li>
             <li>Environment: {import.meta.env.MODE}</li>
           </ul>

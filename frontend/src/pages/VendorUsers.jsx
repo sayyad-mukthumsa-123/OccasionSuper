@@ -28,7 +28,7 @@ function VendorUsers() {
         setLoading(true);
         setError("");
         const res = await fetch(
-          `${import.meta.env.VITE_BACKEND_URL || "https://ocassionsuper.onrender.com"
+          `${import.meta.env.VITE_BACKEND_URL || "https://occasionsuper.onrender.com"
           }/api/admin/vendors`,
           {
             credentials: "include",
@@ -123,7 +123,7 @@ function VendorUsers() {
       console.log("Sending request data:", requestData);
 
       const res = await fetch(
-        `${import.meta.env.VITE_BACKEND_URL || "https://ocassionsuper.onrender.com"
+        `${import.meta.env.VITE_BACKEND_URL || "https://occasionsuper.onrender.com"
         }/api/admin/users/create-vendor`,
         {
           method: "POST",
@@ -150,7 +150,7 @@ function VendorUsers() {
         toast.info("Sending email to vendor...", { autoClose: 1500 });
         
         const emailResponse = await fetch(
-          `${import.meta.env.VITE_BACKEND_URL || "https://ocassionsuper.onrender.com"}/api/vendorEmail/send-mail`,
+          `${import.meta.env.VITE_BACKEND_URL || "https://occasionsuper.onrender.com"}/api/vendorEmail/send-mail`,
           {
             method: "POST",
             headers: {

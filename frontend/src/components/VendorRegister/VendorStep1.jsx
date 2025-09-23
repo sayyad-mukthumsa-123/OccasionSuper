@@ -68,7 +68,7 @@ const VendorStep1 = ({
     const timeout = setTimeout(() => {
       fetch(
         `${import.meta.env.VITE_BACKEND_URL ||
-        "https://ocassionsuper.onrender.com"
+        "https://occasionsuper.onrender.com"
         }/api/cities?q=${encodeURIComponent(inputValue)}`,
         {
           signal: controller.signal,

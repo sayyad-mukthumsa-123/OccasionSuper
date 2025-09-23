@@ -73,7 +73,7 @@ const FileUpload = ({
 
         const res = await fetch(
           `${import.meta.env.VITE_BACKEND_URL ||
-          "https://ocassionsuper.onrender.com"
+          "https://occasionsuper.onrender.com"
           }/api/upload`,
           {
             method: "POST",
