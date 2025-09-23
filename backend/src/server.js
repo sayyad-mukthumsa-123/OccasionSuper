@@ -30,6 +30,7 @@ connectDB()
 const PORT = process.env.PORT || 3000;
 
 const allowedOrigins = [
+  'https://occasion-super.vercel.app',
   'http://localhost:5173',
   'https://occasionsuper.in',
   'https://ocassion-super.vercel.app',
